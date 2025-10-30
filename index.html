@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amine - JS Developer</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="photo.css" />
+  </head>
+  <body>
+    <!-- خلفية متحركة -->
+    <div class="background-animation">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <!-- الشريط العلوي -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">Amine</div>
+        <div class="nav-menu">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="main-container">
+      <!-- القسم الرئيسي -->
+      <section id="home" class="hero-section">
+        <div class="hero-content">
+          <div class="profile-container">
+            <img src="profile.jpg" alt="Amine" class="profile-img" />
+            <div class="status-indicator"></div>
+            <div class="tunisia-flag">
+              <span>🇹🇳</span>
+            </div>
+          </div>
+
+          <div class="text-content">
+            <p class="hi-text">Hello, I'm</p>
+            <h1 class="name">Amine</h1>
+            <h2 class="title">I'm a <span class="typed-text"></span></h2>
+            <p class="bio">
+              JavaScript Developer from Tunisia 🇹🇳 Creating amazing web
+              experiences
+            </p>
+
+            <div class="cta-buttons">
+              <a href="#contact" class="btn primary-btn">
+                <i class="fas fa-paper-plane"></i>
+                Contact Me
+              </a>
+              <a href="#" class="btn secondary-btn">
+                <i class="fas fa-download"></i>
+                Download CV
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <div class="mouse">
+            <div class="wheel"></div>
+          </div>
+          <p>Scroll Down</p>
+        </div>
+      </section>
+
+      <!-- قسم About -->
+      <section id="about" class="about-section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              I'm a passionate JavaScript developer from Tunisia with expertise
+              in modern web technologies. I love creating interactive and
+              responsive web applications that make a difference.
+            </p>
+            <div class="info-grid">
+              <div class="info-item">
+                <strong>Name:</strong>
+                <span>Amine</span>
+              </div>
+              <div class="info-item">
+                <strong>Email:</strong>
+                <span>naimiamona20007@gmail.com</span>
+              </div>
+              <div class="info-item">
+                <strong>Location:</strong>
+                <span>Tunisia -Jendouba</span>
+              </div>
+              <div class="info-item">
+                <strong>Freelance:</strong>
+                <span class="available">Available</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم Skills -->
+      <section id="skills" class="skills-section">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Frontend</h3>
+            <div class="skills-list">
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Vue.js</span>
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">Sass</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Backend</h3>
+            <div class="skills-list">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Firebase</span>
+              <span class="skill-tag">MySQL</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Tools</h3>
+            <div class="skills-list">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">Webpack</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Postman</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم Contact -->
+      <section id="contact" class="contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <p>
+              Feel free to reach out for collaborations or just a friendly hello
+              👋
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <h4>Email</h4>
+                  <span>naimiamona20007@gmail.com</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h4>Location</h4>
+                  <span>Tunisia -Jendouba</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://discord.gg/nHghyeZZ" class="social-btn discord-btn" data-tooltip="Amine#1234">
+              <i class="fab fa-discord"></i>
+            <a
+              href="https://www.instagram.com/amiine_naimi?igsh=bGJuYXdlMWc5N2Rp"
+              class="social-btn instagram-btn"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.tiktok.com/@amiine_naimi?_t=ZS-90zOySAyhTY&_r=1"
+              class="social-btn tiktok-btn"
+            >
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a
+              href="https://www.facebook.com/share/19yrBxiLiT/"
+              class="social-btn facebook-btn"
+            >
+              <i class="fab fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Amine from Tunisia. All rights reserved. 🇹🇳</p>
+    </footer>
+
+    <script src="photo.js"></script>
+  </body>
+</html>
